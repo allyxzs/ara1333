@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 1333 Literature Explorer logo">
+  <rect width="240" height="240" rx="44" fill="#02181a"/>
+  <g stroke="#2dd4bf" stroke-opacity="0.65" stroke-width="3">
+    <line x1="120" y1="62" x2="58" y2="118"/>
+    <line x1="120" y1="62" x2="182" y2="112"/>
+    <line x1="58" y1="118" x2="96" y2="182"/>
+    <line x1="182" y1="112" x2="150" y2="180"/>
+    <line x1="96" y1="182" x2="150" y2="180"/>
+    <line x1="120" y1="62" x2="120" y2="128"/>
+    <line x1="58" y1="118" x2="120" y2="128"/>
+    <line x1="182" y1="112" x2="120" y2="128"/>
+    <line x1="120" y1="128" x2="96" y2="182"/>
+    <line x1="120" y1="128" x2="150" y2="180"/>
+  </g>
+  <g fill="#04211f" stroke="#2dd4bf" stroke-width="3.5">
+    <circle cx="120" cy="62" r="17"/>
+    <circle cx="58" cy="118" r="13"/>
+    <circle cx="182" cy="112" r="14"/>
+    <circle cx="96" cy="182" r="12"/>
+    <circle cx="150" cy="180" r="13"/>
+  </g>
+  <circle cx="120" cy="128" r="21" fill="#04211f" stroke="#facc15" stroke-width="4"/>
+  <g fill="#99f6e4">
+    <circle cx="120" cy="62" r="4.5"/><circle cx="58" cy="118" r="4"/>
+    <circle cx="182" cy="112" r="4"/><circle cx="96" cy="182" r="4"/>
+    <circle cx="150" cy="180" r="4"/>
+  </g>
+  <text x="120" y="136" fill="#facc15" font-family="Georgia,serif" font-size="21" font-weight="bold" text-anchor="middle">Aa</text>
+</svg>
